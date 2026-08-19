@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Portal | Register</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+
+    <section class="image-side">
+      <img class="background-image" src="photo_6057692930677346289_y.jpg" alt="School building">
+      <div class="image-message">Add your image in <code>index.html</code></div>
+
+      <div class="welcome-text">
+        <p class="school-name">SCHOOL PORTAL</p>
+        <h1>Start your<br>school journey.</h1>
+        <p>Create an account to access school announcements, activities, and student services.</p>
+      </div>
+    </section>
+
+    <section class="form-side">
+      <div class="form-card">
+        <p class="mobile-school-name">SCHOOL PORTAL</p>
+        <h2>Register Account</h2>
+        <p class="subtitle">Create a new account?</p>
+
+        <form id="signup-form">
+          <label for="name">Full Name</label>
+          <input id="name" type="text" placeholder="Full Name" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="Email" required>
+
+          <label for="password">Password</label>
+          <div class="password-row">
+            <input id="password" type="password" placeholder="Password" minlength="8" required>
+            <button id="show-password" type="button">Show</button>
+          </div>
+
+          <button class="signup-button" type="submit">Sign up</button>
+        </form>
+
+        <p class="signin-text">Already have an account? <a href="signin.html">Sign in</a></p>
+        <p id="message" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

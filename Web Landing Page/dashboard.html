@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lighthouse | Home</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <main class="dashboard">
+    <aside class="sidebar">
+      <div class="brand"><img class="brand-logo" src="cccofficial.png" alt="Cainta Catholic College logo"> LIGHTHOUSE</div>
+      <nav>
+        <a class="active" href="dashboard.html">Home</a>
+        <a href="#calendar">School Calendar</a>
+        <a href="reservation.html">Reservations</a>
+        <a href="repair.html">Maintenance</a>
+        <a href="notifications.html">Notifications <span class="nav-badge">0</span></a>
+        <a class="admin-only hidden" href="admin.html">Admin Requests</a>
+      </nav>
+      <a class="account-settings" href="account-settings.html">Account Settings</a>
+      <a class="signout" href="signin.html">Log Out</a>
+    </aside>
+    <section class="main-content">
+      <header class="top-bar"><div><p>WELCOME BACK</p><h1 id="welcome-name">Student</h1></div><img class="profile-image" src="PFP.png" alt="Student profile"></header>
+      <section class="hero-image"><img src="cccimage.avif" alt="School building"><div class="hero-text"><p>CAINTA CATHOLIC COLLEGE</p><h2>Welcome to Lighthouse</h2></div></section>
+      <section class="summary-cards">
+        <article><img src="calen.jpg" alt="School Calendar"><div><strong>School Calendar</strong><small id="calendar-summary">Live approved reservations</small></div></article>
+        <article><img src="reser.jpg" alt="Reservations"><div><strong>Reservations</strong><small id="reservation-count">0 requests pending</small></div></article>
+        <article><img src="mainte.jpg" alt="Maintenance"><div><strong>Maintenance</strong><small id="repair-count">0 requests pending</small></div></article>
+      </section>
+      <section class="content-grid">
+        <article class="calendar-panel" id="calendar">
+          <div class="section-title"><div><p>SCHOOL CALENDAR</p><h2 id="calendar-month-title">Loading calendar…</h2></div><a class="calendar-link" href="calendar.html">View full calendar</a></div>
+          <div class="calendar" id="dashboard-calendar"></div>
+        </article>
+        <aside class="updates-panel"><p class="panel-label">UPDATES</p><h2>Request status</h2><div id="request-statuses" aria-live="polite"></div></aside>
+      </section>
+      <section class="action-section"><a class="action-button" href="reservation.html">Make a reservation</a><a class="action-button maintenance-button" href="repair.html">Request maintenance</a></section>
+    </section>
+  </main>
+  <script src="api.js"></script>
+  <script src="calendar.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

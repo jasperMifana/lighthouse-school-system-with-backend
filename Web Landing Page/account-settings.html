@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lighthouse | Account Settings</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="account-settings.css">
+</head>
+<body>
+  <main class="dashboard">
+    <aside class="sidebar">
+      <div class="brand">
+        <img class="brand-logo" src="cccofficial.png" alt="College logo">
+        LIGHTHOUSE
+      </div>
+
+      <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="dashboard.html#calendar">School Calendar</a>
+        <a href="reservation.html">Reservations</a>
+        <a href="repair.html">Maintenance</a>
+        <a href="notifications.html">Notifications <span class="nav-badge">2</span></a>
+        <a class="admin-only hidden" href="admin.html">Admin Requests</a>
+      </nav>
+
+      <a class="account-settings active" href="account-settings.html">Account Settings</a>
+      <a class="signout" href="signin.html">Log Out</a>
+    </aside>
+
+    <section class="main-content">
+      <header class="top-bar">
+        <div><p>ACCOUNT</p><h1>Account Settings</h1></div>
+        <img class="profile-image" src="PFP.png" alt="Student profile">
+      </header>
+
+      <section class="account-options">
+        <button class="option-button active" type="button" data-section="profile-section">View Profile</button>
+        <button class="option-button" type="button" data-section="password-section">Change Password</button>
+      </section>
+
+      <section class="settings-card" id="profile-section">
+        <h2>My Profile</h2>
+        <div class="profile-picture-editor">
+          <label class="profile-picture-trigger" for="profile-picture" title="Change profile picture">
+            <img class="settings-profile-image" src="PFP.png" alt="Student profile">
+            <span class="profile-camera" aria-hidden="true">&#128247;</span>
+            <span class="sr-only">Change profile picture</span>
+          </label>
+          <input id="profile-picture" type="file" accept="image/png,image/jpeg,image/avif" hidden>
+          <button id="remove-picture" class="remove-picture" type="button">Use initials instead</button>
+        </div>
+        <p id="profile-picture-message" role="status"></p>
+        <p><strong>Name:</strong> <span id="profile-name"></span></p>
+        <p><strong>Email:</strong> <span id="profile-email"></span></p>
+      </section>
+
+      <form class="change-password-form hidden" id="password-section">
+        <h2>Change Password</h2>
+
+        <label>Current password</label>
+        <input id="current-password" type="password" required>
+
+        <label>New password</label>
+        <input id="new-password" type="password" minlength="8" required>
+
+        <label>Confirm new password</label>
+        <input id="confirm-password" type="password" minlength="8" required>
+
+        <button type="submit">Change Password</button>
+        <p id="password-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="api.js"></script>
+  <script src="account-settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lighthouse | Repair Request</title>
+  <link rel="stylesheet" href="repair.css">
+</head>
+<body>
+  <main class="repair-page">
+    <aside class="sidebar">
+      <div class="brand"><img src="cccofficial.png" alt="College logo"> LIGHTHOUSE</div>
+      <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="dashboard.html#calendar">School Calendar</a>
+        <a href="reservation.html">Reservations</a>
+        <a class="active" href="repair.html">Maintenance</a>
+        <a id="notifications-link" href="notifications.html">Notifications <span class="nav-badge">2</span></a>
+        <a class="admin-only hidden" href="admin.html">Admin Requests</a>
+      </nav>
+      <a class="account-settings" href="account-settings.html">Account Settings</a>
+      <a class="signout" href="signin.html">Log Out</a>
+    </aside>
+
+    <section class="main-content">
+      <header class="top-bar">
+        <div><p>LIGHTHOUSE SERVICES</p><h1>Repair Request</h1></div>
+        <img class="profile-image" src="PFP.png" alt="Student profile">
+      </header>
+
+      <section class="repair-layout">
+        <form class="repair-form" id="repair-form">
+          <h2>Report a repair</h2>
+          <p class="intro">Tell us where the problem is and add a photo if available.</p>
+
+          <label for="building">Building <span>*</span></label>
+          <select id="building" required>
+            <option value="">Select building</option>
+            <option>Pope Francis </option>
+            <option>School Gymnasium</option>
+            <option>Administration Building</option>
+          </select>
+
+          <div class="two-columns">
+            <div><label for="floor">Floor number <span>*</span></label><select id="floor" required><option value="">Select floor</option><option>Ground Floor</option><option>First Floor</option><option>Second Floor</option><option>Third Floor</option></select></div>
+            <div><label for="room">Room number <span>*</span></label><input id="room" type="text" placeholder="Example: 204" required></div>
+          </div>
+
+          <label for="photos">Upload photos</label>
+          <label class="upload-box" for="photos" id="upload-box">
+            <span>▣</span>
+            <strong>Choose photos or drop them here</strong>
+            <small>JPG, PNG, or AVIF · up to 3 photos, 2 MB each</small>
+          </label>
+          <input id="photos" type="file" accept="image/png,image/jpeg,image/avif" multiple hidden>
+          <p class="file-name" id="file-name">No photos selected</p>
+
+          <label for="description">Description <span>*</span></label>
+          <textarea id="description" placeholder="Describe the repair needed" required></textarea>
+
+          <button type="submit">Send Request</button>
+          <p class="form-message" id="form-message" role="status"></p>
+        </form>
+
+        <aside class="help-card">
+          <p class="help-label">MAINTENANCE HELP</p>
+          <h2>What happens next?</h2>
+          <ol>
+            <li>Submit your repair request.</li>
+            <li>An administrator reviews it.</li>
+            <li>Maintenance staff receives the approved request.</li>
+            <li>You can check the status on your dashboard.</li>
+          </ol>
+          <p>If there is an emergency, please contact the school office directly.</p>
+        </aside>
+      </section>
+    </section>
+  </main>
+  <script src="api.js"></script>
+  <script src="repair.js"></script>
+</body>
+</html>
