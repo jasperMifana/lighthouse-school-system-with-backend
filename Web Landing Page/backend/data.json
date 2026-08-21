@@ -44,6 +44,17 @@
       },
       "role": "student",
       "createdAt": "2026-08-18T15:32:02.384Z"
+    },
+    {
+      "id": "3081e887-32fa-4e3d-8a35-57da158d436e",
+      "name": "E-Jhay Esplana",
+      "email": "esplanaejhaym@gmail.com",
+      "passwordHash": {
+        "salt": "4538e46ff7dd612098417fd4574d48d8",
+        "value": "7b23ca4ab37afe4a38c022ba0ce8fadf678743ecfec36fe114404e6d906a565d5f60afe9702d7ca77b1a09bb62c938ce85535cd1b9369e3818fed30b768db184"
+      },
+      "role": "student",
+      "createdAt": "2026-08-21T14:11:33.066Z"
     }
   ],
   "reservations": [
@@ -130,6 +141,29 @@
       "status": "Approved",
       "notificationRead": true,
       "createdAt": "2026-08-18T15:02:26.931Z"
+    },
+    {
+      "id": "7e58dc4e-35a7-4784-bf88-f20923c55745",
+      "userId": "3081e887-32fa-4e3d-8a35-57da158d436e",
+      "event": "Sports Event",
+      "facility": "School Gymnasium",
+      "equipment": [
+        {
+          "name": "Tables and Chairs",
+          "quantity": 300
+        },
+        {
+          "name": "Sound System",
+          "quantity": 2
+        }
+      ],
+      "startDate": "2026-08-07",
+      "startTime": "12:00",
+      "endDate": "2026-08-07",
+      "endTime": "17:00",
+      "status": "Pending",
+      "notificationRead": false,
+      "createdAt": "2026-08-21T14:28:36.067Z"
     }
   ],
   "repairs": [

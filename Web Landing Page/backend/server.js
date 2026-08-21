@@ -6,6 +6,7 @@ const path = require('path');
 const app = express();
 const PORT = process.env.PORT || 3000;
 const DATA_FILE = path.join(__dirname, 'data.json');
+const APP_ROOT = path.join(__dirname, '..');
 const sessions = new Map();
 const ADMIN_EMAIL = 'admin@lighthouse.local';
 const ADMIN_PASSWORD = 'Admin123!';
@@ -38,7 +39,13 @@ function requireAdmin(req, res, next) {
 }
 
 app.use(express.json({ limit: '10mb' }));
-app.use(express.static(__dirname));
+app.use(express.static(APP_ROOT));
+app.use(express.static(path.join(APP_ROOT, 'public')));
+app.use(express.static(path.join(APP_ROOT, 'scripts')));
+app.use(express.static(path.join(APP_ROOT, 'styles')));
+app.use(express.static(path.join(APP_ROOT, 'templates')));
+
+app.get('/', (req, res) => res.sendFile(path.join(APP_ROOT, 'templates', 'index.html')));
 
 function isImageDataUrl(value) {
   return typeof value === 'string'
