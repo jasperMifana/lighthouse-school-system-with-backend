@@ -1,35 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lighthouse | Notifications</title>
-  <link rel="stylesheet" href="dashboard.css">
-</head>
-<body>
-  <main class="dashboard">
-    <aside class="sidebar">
-      <div class="brand"><img class="brand-logo" src="cccofficial.png" alt="Cainta Catholic College logo"> LIGHTHOUSE</div>
-      <nav>
-        <a href="dashboard.html">Home</a>
-        <a href="dashboard.html#calendar">School Calendar</a>
-        <a href="reservation.html">Reservations</a>
-        <a href="repair.html">Maintenance</a>
-        <a class="active" href="notifications.html">Notifications <span class="nav-badge">0</span></a>
-        <a class="admin-only hidden" href="admin.html">Admin Requests</a>
-      </nav>
-      <a class="account-settings" href="account-settings.html">Account Settings</a>
-      <a class="signout" href="signin.html">Log Out</a>
-    </aside>
-    <section class="main-content notifications-page">
-      <header class="top-bar"><div><p>LIGHTHOUSE</p><h1>Notifications</h1></div><img class="profile-image" src="PFP.png" alt="Student profile"></header>
-      <section class="notification-list" aria-label="Notifications">
-        <div class="notification-list-heading"><div><p>RECENT UPDATES</p><h2>Notifications</h2></div><button id="mark-all-read" type="button">Mark all as read</button></div>
-        <div id="notification-items"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lighthouse | Notifications</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <main class="dashboard">
+      <aside class="sidebar">
+        <div class="brand">
+          <img
+            class="brand-logo"
+            src="images/cccofficial.png"
+            alt="Cainta Catholic College logo"
+          />
+          LIGHTHOUSE
+        </div>
+        <nav>
+          <a href="dashboard.html">Home</a>
+          <a href="dashboard.html#calendar">School Calendar</a>
+          <a href="reservation.html">Reservations</a>
+          <a href="repair.html">Maintenance</a>
+          <a class="active" href="notifications.html"
+            >Notifications <span class="nav-badge">0</span></a
+          >
+          <a class="admin-only hidden" href="admin.html">Admin Requests</a>
+        </nav>
+        <a class="account-settings" href="account-settings.html"
+          >Account Settings</a
+        >
+        <a class="signout" href="signin.html">Log Out</a>
+      </aside>
+      <section class="main-content notifications-page">
+        <header class="top-bar">
+          <div>
+            <p>LIGHTHOUSE</p>
+            <h1>Notifications</h1>
+          </div>
+          <img
+            class="profile-image"
+            src="images/PFP.png"
+            alt="Student profile"
+          />
+        </header>
+        <section class="notification-list" aria-label="Notifications">
+          <div class="notification-list-heading">
+            <div>
+              <p>RECENT UPDATES</p>
+              <h2>Notifications</h2>
+            </div>
+            <button id="mark-all-read" type="button">Mark all as read</button>
+          </div>
+          <div id="notification-items"></div>
+        </section>
       </section>
-    </section>
-  </main>
-  <script src="api.js"></script>
-  <script src="notifications.js"></script>
-</body>
+    </main>
+    <script src="api.js"></script>
+    <script src="notifications.js"></script>
+  </body>
 </html>

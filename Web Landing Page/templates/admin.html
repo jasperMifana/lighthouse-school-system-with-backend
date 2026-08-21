@@ -1,32 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lighthouse | Admin Requests</title>
-  <link rel="stylesheet" href="dashboard.css">
-  <link rel="stylesheet" href="admin.css">
-</head>
-<body>
-  <main class="dashboard">
-    <aside class="sidebar">
-      <div class="brand"><img class="brand-logo" src="cccofficial.png" alt="College logo"> LIGHTHOUSE</div>
-      <nav>
-        <a href="dashboard.html">Home</a><a href="#calendar">School Calendar</a><a href="reservation.html">Reservations</a><a href="repair.html">Maintenance</a><a href="notifications.html">Notifications <span class="nav-badge">0</span></a><a class="active" href="admin.html">Admin Requests</a>
-      </nav>
-      <a class="account-settings" href="account-settings.html">Account Settings</a><a class="signout" href="signin.html">Log Out</a>
-    </aside>
-    <section class="main-content admin-page">
-      <header class="top-bar"><div><p>ADMINISTRATION</p><h1>Request Management</h1></div><img class="profile-image" src="PFP.png" alt="Administrator profile"></header>
-      <p class="admin-intro">Review all submitted reservations and maintenance requests. Assign a staff member to each maintenance request.</p>
-      <section class="calendar-panel admin-calendar" id="calendar">
-        <div class="section-title"><div><p>SCHOOL CALENDAR</p><h2 id="admin-calendar-title">Loading calendar…</h2></div><a class="calendar-link" href="calendar.html">View full calendar</a></div>
-        <div class="calendar" id="admin-calendar"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lighthouse | Admin Requests</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <main class="dashboard">
+      <aside class="sidebar">
+        <div class="brand">
+          <img
+            class="brand-logo"
+            src="images/cccofficial.png"
+            alt="College logo"
+          />
+          LIGHTHOUSE
+        </div>
+        <nav>
+          <a href="dashboard.html">Home</a
+          ><a href="#calendar">School Calendar</a
+          ><a href="reservation.html">Reservations</a
+          ><a href="repair.html">Maintenance</a
+          ><a href="notifications.html"
+            >Notifications <span class="nav-badge">0</span></a
+          ><a class="active" href="admin.html">Admin Requests</a>
+        </nav>
+        <a class="account-settings" href="account-settings.html"
+          >Account Settings</a
+        ><a class="signout" href="signin.html">Log Out</a>
+      </aside>
+      <section class="main-content admin-page">
+        <header class="top-bar">
+          <div>
+            <p>ADMINISTRATION</p>
+            <h1>Request Management</h1>
+          </div>
+          <img
+            class="profile-image"
+            src="images/PFP.png"
+            alt="Administrator profile"
+          />
+        </header>
+        <p class="admin-intro">
+          Review all submitted reservations and maintenance requests. Assign a
+          staff member to each maintenance request.
+        </p>
+        <section class="calendar-panel admin-calendar" id="calendar">
+          <div class="section-title">
+            <div>
+              <p>SCHOOL CALENDAR</p>
+              <h2 id="admin-calendar-title">Loading calendar…</h2>
+            </div>
+            <a class="calendar-link" href="calendar.html">View full calendar</a>
+          </div>
+          <div class="calendar" id="admin-calendar"></div>
+        </section>
+        <section class="admin-section">
+          <div class="admin-heading">
+            <h2>Reservation requests</h2>
+            <span id="reservation-total"></span>
+          </div>
+          <div id="admin-reservations" class="request-list"></div>
+        </section>
+        <section class="admin-section">
+          <div class="admin-heading">
+            <h2>Maintenance requests</h2>
+            <span id="repair-total"></span>
+          </div>
+          <div id="admin-repairs" class="request-list"></div>
+        </section>
       </section>
-      <section class="admin-section"><div class="admin-heading"><h2>Reservation requests</h2><span id="reservation-total"></span></div><div id="admin-reservations" class="request-list"></div></section>
-      <section class="admin-section"><div class="admin-heading"><h2>Maintenance requests</h2><span id="repair-total"></span></div><div id="admin-repairs" class="request-list"></div></section>
-    </section>
-  </main>
-  <script src="api.js"></script><script src="calendar.js"></script><script src="admin.js"></script>
-</body>
+    </main>
+    <script src="api.js"></script>
+    <script src="calendar.js"></script>
+    <script src="admin.js"></script>
+  </body>
 </html>

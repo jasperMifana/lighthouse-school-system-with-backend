@@ -1,93 +1,167 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lighthouse | Reservation Request</title>
-  <link rel="stylesheet" href="reservation.css">
-</head>
-<body>
-  <main class="reservation-page">
-    <aside class="sidebar">
-      <div class="brand"><img src="cccofficial.png" alt="College logo"> LIGHTHOUSE</div>
-      <nav>
-        <a href="dashboard.html">Home</a>
-        <a href="dashboard.html#calendar">School Calendar</a>
-        <a class="active" href="reservation.html">Reservations</a>
-        <a href="repair.html">Maintenance</a>
-        <a id="notifications-link" href="notifications.html">Notifications <span class="nav-badge">2</span></a>
-        <a class="admin-only hidden" href="admin.html">Admin Requests</a>
-      </nav>
-      <a class="account-settings" href="account-settings.html">Account Settings</a>
-      <a class="signout" href="signin.html">Log Out</a>
-    </aside>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lighthouse | Reservation Request</title>
+    <link rel="stylesheet" href="reservation.css" />
+  </head>
+  <body>
+    <main class="reservation-page">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="images/cccofficial.png" alt="College logo" /> LIGHTHOUSE
+        </div>
+        <nav>
+          <a href="dashboard.html">Home</a>
+          <a href="dashboard.html#calendar">School Calendar</a>
+          <a class="active" href="reservation.html">Reservations</a>
+          <a href="repair.html">Maintenance</a>
+          <a id="notifications-link" href="notifications.html"
+            >Notifications <span class="nav-badge">2</span></a
+          >
+          <a class="admin-only hidden" href="admin.html">Admin Requests</a>
+        </nav>
+        <a class="account-settings" href="account-settings.html"
+          >Account Settings</a
+        >
+        <a class="signout" href="signin.html">Log Out</a>
+      </aside>
 
-    <section class="main-content">
-      <header class="top-bar">
-        <div><p>LIGHTHOUSE SERVICES</p><h1>Reservation Request</h1></div>
-        <img class="profile-image" src="PFP.png" alt="Student profile">
-      </header>
+      <section class="main-content">
+        <header class="top-bar">
+          <div>
+            <p>LIGHTHOUSE SERVICES</p>
+            <h1>Reservation Request</h1>
+          </div>
+          <img
+            class="profile-image"
+            src="images/PFP.png"
+            alt="Student profile"
+          />
+        </header>
 
-      <section class="reservation-layout">
-        <form class="reservation-form" id="reservation-form">
-          <h2>Reserve a facility</h2>
-          <p class="intro">Complete the form below to request a school facility.</p>
+        <section class="reservation-layout">
+          <form class="reservation-form" id="reservation-form">
+            <h2>Reserve a facility</h2>
+            <p class="intro">
+              Complete the form below to request a school facility.
+            </p>
 
-          <label for="event-name">Name of event <span>*</span></label>
-          <input id="event-name" type="text" placeholder="Example: Faculty Meeting" required>
+            <label for="event-name">Name of event <span>*</span></label>
+            <input
+              id="event-name"
+              type="text"
+              placeholder="Example: Faculty Meeting"
+              required
+            />
 
-          <label for="facility">Choose facility <span>*</span></label>
-          <select id="facility" required>
-            <option value="">Select a facility</option>
-            <option>Computer Lab 3floor</option>
-            <option>Auditorium</option>
-            <option>School Gymnasium</option>
-            <option>Library</option>
-            <option>Covered Court</option>
-          </select>
+            <label for="facility">Choose facility <span>*</span></label>
+            <select id="facility" required>
+              <option value="">Select a facility</option>
+              <option>Computer Lab 3floor</option>
+              <option>Auditorium</option>
+              <option>School Gymnasium</option>
+              <option>Library</option>
+              <option>Covered Court</option>
+            </select>
 
-          <label>Equipment <span>*</span></label>
-          <div id="equipment-list">
-            <div class="equipment-row">
-              <select class="equipment" required><option value="">Select equipment</option><option>Tables and Chairs</option><option>Projector</option><option>Sound System</option></select>
-              <input class="equipment-quantity" type="number" min="1" placeholder="Quantity" required>
-              <button class="remove-equipment" type="button" aria-label="Remove equipment">Remove</button>
+            <label>Equipment <span>*</span></label>
+            <div id="equipment-list">
+              <div class="equipment-row">
+                <select class="equipment" required>
+                  <option value="">Select equipment</option>
+                  <option>Tables and Chairs</option>
+                  <option>Projector</option>
+                  <option>Sound System</option>
+                </select>
+                <input
+                  class="equipment-quantity"
+                  type="number"
+                  min="1"
+                  placeholder="Quantity"
+                  required
+                />
+                <button
+                  class="remove-equipment"
+                  type="button"
+                  aria-label="Remove equipment"
+                >
+                  Remove
+                </button>
+              </div>
             </div>
-          </div>
-          <button class="add-equipment" id="add-equipment" type="button">+ Add another equipment</button>
+            <button class="add-equipment" id="add-equipment" type="button">
+              + Add another equipment
+            </button>
 
-          <div class="two-columns">
-            <div><label for="start-date">Start date <span>*</span></label><input id="start-date" type="date" required></div>
-            <div><label for="start-time">Start time <span>*</span></label><input id="start-time" type="time" required></div>
-          </div>
+            <div class="two-columns">
+              <div>
+                <label for="start-date">Start date <span>*</span></label
+                ><input id="start-date" type="date" required />
+              </div>
+              <div>
+                <label for="start-time">Start time <span>*</span></label
+                ><input id="start-time" type="time" required />
+              </div>
+            </div>
 
-          <div class="two-columns">
-            <div><label for="end-date">End date <span>*</span></label><input id="end-date" type="date" required></div>
-            <div><label for="end-time">End time <span>*</span></label><input id="end-time" type="time" required></div>
-          </div>
+            <div class="two-columns">
+              <div>
+                <label for="end-date">End date <span>*</span></label
+                ><input id="end-date" type="date" required />
+              </div>
+              <div>
+                <label for="end-time">End time <span>*</span></label
+                ><input id="end-time" type="time" required />
+              </div>
+            </div>
 
-          <button type="submit">Send Request</button>
-          <p class="form-message" id="form-message" role="status"></p>
-        </form>
+            <button type="submit">Send Request</button>
+            <p class="form-message" id="form-message" role="status"></p>
+          </form>
 
-        <aside class="summary-card">
-          <p class="summary-label">REQUEST SUMMARY</p>
-          <h2>Your reservation</h2>
-          <dl>
-            <div><dt>Event</dt><dd id="summary-event">—</dd></div>
-            <div><dt>Facility</dt><dd id="summary-facility">—</dd></div>
-            <div><dt>Equipment</dt><dd id="summary-equipment">—</dd></div>
-            <div><dt>Start date</dt><dd id="summary-start-date">—</dd></div>
-            <div><dt>End date</dt><dd id="summary-end-date">—</dd></div>
-            <div><dt>Start time</dt><dd id="summary-start-time">—</dd></div>
-            <div><dt>End time</dt><dd id="summary-end-time">—</dd></div>
-          </dl>
-          <p class="summary-note">Your request will be sent to the administrator for approval.</p>
-        </aside>
+          <aside class="summary-card">
+            <p class="summary-label">REQUEST SUMMARY</p>
+            <h2>Your reservation</h2>
+            <dl>
+              <div>
+                <dt>Event</dt>
+                <dd id="summary-event">—</dd>
+              </div>
+              <div>
+                <dt>Facility</dt>
+                <dd id="summary-facility">—</dd>
+              </div>
+              <div>
+                <dt>Equipment</dt>
+                <dd id="summary-equipment">—</dd>
+              </div>
+              <div>
+                <dt>Start date</dt>
+                <dd id="summary-start-date">—</dd>
+              </div>
+              <div>
+                <dt>End date</dt>
+                <dd id="summary-end-date">—</dd>
+              </div>
+              <div>
+                <dt>Start time</dt>
+                <dd id="summary-start-time">—</dd>
+              </div>
+              <div>
+                <dt>End time</dt>
+                <dd id="summary-end-time">—</dd>
+              </div>
+            </dl>
+            <p class="summary-note">
+              Your request will be sent to the administrator for approval.
+            </p>
+          </aside>
+        </section>
       </section>
-    </section>
-  </main>
-  <script src="api.js"></script>
-  <script src="reservation.js"></script>
-</body>
+    </main>
+    <script src="api.js"></script>
+    <script src="reservation.js"></script>
+  </body>
 </html>

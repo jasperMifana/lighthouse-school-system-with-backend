@@ -1,57 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>School Portal | Sign in</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <main class="page">
-    <!-- Change YOUR-IMAGE.jpg to the same picture filename used in index.html. -->
-    <section class="image-side">
-      <img class="background-image" src="photo_6057692930677346289_y.jpg" alt="School building">
-      <div class="image-message">Add your image in <code>signin.html</code></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Portal | Sign in</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <!-- Change YOUR-IMAGE.jpg to the same picture filename used in index.html. -->
+      <section class="image-side">
+        <img
+          class="background-image"
+          src="images/photo_6057692930677346289_y.jpg"
+          alt="School building"
+        />
+        <div class="image-message">
+          Add your image in <code>signin.html</code>
+        </div>
 
-      <div class="welcome-text">
-        <p class="school-name">SCHOOL PORTAL</p>
-        <h1>Welcome<br>back.</h1>
-        <p>Sign in to continue to your school portal account.</p>
-      </div>
-    </section>
+        <div class="welcome-text">
+          <p class="school-name">SCHOOL PORTAL</p>
+          <h1>Welcome<br />back.</h1>
+          <p>Sign in to continue to your school portal account.</p>
+        </div>
+      </section>
 
-    <section class="form-side">
-      <div class="form-card">
-        <p class="mobile-school-name">SCHOOL PORTAL</p>
-        <h2>Sign in</h2>
-        <p class="subtitle">Sign in to access your account?</p>
+      <section class="form-side">
+        <div class="form-card">
+          <p class="mobile-school-name">SCHOOL PORTAL</p>
+          <h2>Sign in</h2>
+          <p class="subtitle">Sign in to access your account?</p>
 
-        <!-- action makes the page change even if JavaScript is turned off. -->
-        <form id="signin-form" novalidate>
-          <label for="signin-email">Email</label>
-          <input id="signin-email" type="email" placeholder="Email" required>
+          <!-- action makes the page change even if JavaScript is turned off. -->
+          <form id="signin-form" novalidate>
+            <label for="signin-email">Email</label>
+            <input
+              id="signin-email"
+              type="email"
+              placeholder="Email"
+              required
+            />
 
-          <label for="signin-password">Password</label>
-          <div class="password-row">
-            <input id="signin-password" type="password" placeholder="Password" required>
-            <button id="show-signin-password" type="button">Show</button>
-          </div>
+            <label for="signin-password">Password</label>
+            <div class="password-row">
+              <input
+                id="signin-password"
+                type="password"
+                placeholder="Password"
+                required
+              />
+              <button id="show-signin-password" type="button">Show</button>
+            </div>
 
-          <div class="login-options">
-            <label class="remember"><input type="checkbox"> Remember me</label>
-            <a href="#forgot-password">Forgot Password?</a>
-          </div>
+            <div class="login-options">
+              <label class="remember"
+                ><input type="checkbox" /> Remember me</label
+              >
+              <a href="#forgot-password">Forgot Password?</a>
+            </div>
 
-          <button class="signup-button" type="submit">Login</button>
-        </form>
+            <button class="signup-button" type="submit">Login</button>
+          </form>
 
-        <p class="signin-text">Don't have an account? <a href="index.html">Register Account</a></p>
-        <p class="message" id="signin-message"></p>
-      </div>
-    </section>
-  </main>
+          <p class="signin-text">
+            Don't have an account? <a href="index.html">Register Account</a>
+          </p>
+          <p class="message" id="signin-message"></p>
+        </div>
+      </section>
+    </main>
 
-  <script src="api.js"></script>
-  <script src="script.js"></script>
-</body>
+    <script src="api.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>

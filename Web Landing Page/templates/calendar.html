@@ -1,29 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lighthouse | School Calendar</title>
-  <link rel="stylesheet" href="dashboard.css">
-  <link rel="stylesheet" href="calendar.css">
-</head>
-<body>
-  <main class="dashboard">
-    <aside class="sidebar">
-      <div class="brand"><img class="brand-logo" src="cccofficial.png" alt="College logo"> LIGHTHOUSE</div>
-      <nav>
-        <a href="dashboard.html">Home</a><a class="active" href="calendar.html">School Calendar</a><a href="reservation.html">Reservations</a><a href="repair.html">Maintenance</a><a href="notifications.html">Notifications <span class="nav-badge">0</span></a><a class="admin-only hidden" href="admin.html">Admin Requests</a>
-      </nav>
-      <a class="account-settings" href="account-settings.html">Account Settings</a><a class="signout" href="signin.html">Log Out</a>
-    </aside>
-    <section class="main-content full-calendar-page">
-      <header class="top-bar"><div><p>SCHOOL CALENDAR</p><h1>Approved reservations</h1></div><div class="calendar-header-actions"><button id="back-button" type="button">← Back</button><img class="profile-image" src="PFP.png" alt="Student profile"></div></header>
-      <section class="calendar-panel full-calendar-panel">
-        <div class="section-title"><button id="previous-month" type="button">Previous</button><div class="calendar-month-heading"><p>MONTH VIEW</p><h2 id="full-calendar-title">Loading calendar…</h2></div><button id="next-month" type="button">Next</button></div>
-        <div class="calendar full-calendar" id="full-calendar"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lighthouse | School Calendar</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="calendar.css" />
+  </head>
+  <body>
+    <main class="dashboard">
+      <aside class="sidebar">
+        <div class="brand">
+          <img
+            class="brand-logo"
+            src="images/cccofficial.png"
+            alt="College logo"
+          />
+          LIGHTHOUSE
+        </div>
+        <nav>
+          <a href="dashboard.html">Home</a
+          ><a class="active" href="calendar.html">School Calendar</a
+          ><a href="reservation.html">Reservations</a
+          ><a href="repair.html">Maintenance</a
+          ><a href="notifications.html"
+            >Notifications <span class="nav-badge">0</span></a
+          ><a class="admin-only hidden" href="admin.html">Admin Requests</a>
+        </nav>
+        <a class="account-settings" href="account-settings.html"
+          >Account Settings</a
+        ><a class="signout" href="signin.html">Log Out</a>
+      </aside>
+      <section class="main-content full-calendar-page">
+        <header class="top-bar">
+          <div>
+            <p>SCHOOL CALENDAR</p>
+            <h1>Approved reservations</h1>
+          </div>
+          <div class="calendar-header-actions">
+            <button id="back-button" type="button">← Back</button
+            ><img
+              class="profile-image"
+              src="images/PFP.png"
+              alt="Student profile"
+            />
+          </div>
+        </header>
+        <section class="calendar-panel full-calendar-panel">
+          <div class="section-title">
+            <button id="previous-month" type="button">Previous</button>
+            <div class="calendar-month-heading">
+              <p>MONTH VIEW</p>
+              <h2 id="full-calendar-title">Loading calendar…</h2>
+            </div>
+            <button id="next-month" type="button">Next</button>
+          </div>
+          <div class="calendar full-calendar" id="full-calendar"></div>
+        </section>
       </section>
-    </section>
-  </main>
-  <script src="api.js"></script><script src="calendar.js"></script><script src="calendar-page.js"></script>
-</body>
+    </main>
+    <script src="api.js"></script>
+    <script src="calendar.js"></script>
+    <script src="calendar-page.js"></script>
+  </body>
 </html>
